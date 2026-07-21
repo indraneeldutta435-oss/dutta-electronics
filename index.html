@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dutta Electronics - Premium electronics marketplace">
+  <title>Dutta Electronics | Premium Electronics Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">Free delivery on selected orders • Secure shopping • Trusted electronics marketplace</div>
+
+  <header class="header">
+    <a class="brand" href="#">
+      <div class="brand-mark">D</div>
+      <div><strong>Dutta</strong><span>ELECTRONICS</span></div>
+    </a>
+    <div class="search">
+      <input id="searchInput" type="search" placeholder="Search smartphones, laptops, TVs and more...">
+      <button id="searchBtn">⌕</button>
+    </div>
+    <div class="header-actions">
+      <button class="icon-btn" title="Wishlist">♡</button>
+      <button class="icon-btn" title="Account">♙</button>
+      <button class="cart-btn" id="cartBtn">🛒 <span>Cart</span> <b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <button class="menu-btn" id="menuBtn">☰ Categories</button>
+    <a href="#deals">Today's Deals</a><a href="#featured">Featured</a><a href="#brands">Top Brands</a><a href="#new">New Arrivals</a><a href="#support">Support</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE FUTURE OF ELECTRONICS</p>
+        <h1>Technology that<br><span>moves you forward.</span></h1>
+        <p class="hero-text">Discover premium devices, trusted brands, and smarter technology — all in one place.</p>
+        <div class="hero-buttons"><a class="primary-btn" href="#featured">Shop now →</a><a class="secondary-btn" href="#categories">Explore categories</a></div>
+        <div class="hero-stats"><div><strong>50K+</strong><span>Products</span></div><div><strong>100+</strong><span>Top brands</span></div><div><strong>24/7</strong><span>Support</span></div></div>
+      </div>
+      <div class="hero-art"><div class="glow"></div><div class="device-card">◉<small>SMART<br>TECHNOLOGY</small></div><div class="floating-chip">NEW<br><b>2026</b></div></div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="section-head"><div><p class="eyebrow">SHOP BY CATEGORY</p><h2>Find what fits your world.</h2></div><a href="#">View all →</a></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section id="deals" class="deal-banner"><div><p class="eyebrow">LIMITED TIME OFFER</p><h2>Upgrade your setup.<br><span>Save more today.</span></h2><p>Exclusive offers on selected electronics.</p><a class="primary-btn" href="#featured">Explore deals →</a></div><div class="deal-number">50<small>% OFF</small></div></section>
+
+    <section id="featured" class="section">
+      <div class="section-head"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Featured products.</h2></div><div class="tabs"><button class="active">All</button><button>Best Sellers</button><button>New Arrivals</button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section id="brands" class="brands section"><div class="section-head"><div><p class="eyebrow">TRUSTED BY MILLIONS</p><h2>Shop top brands.</h2></div></div><div class="brand-list"><span>APPLE</span><span>SAMSUNG</span><span>SONY</span><span>DELL</span><span>HP</span><span>LENOVO</span><span>ASUS</span><span>JBL</span><span>CANON</span></div></section>
+
+    <section id="support" class="support section"><div><p class="eyebrow">WE'RE HERE TO HELP</p><h2>Need assistance?</h2><p>Our support team is ready to help you choose the right technology.</p></div><div class="support-cards"><div>💬<b>Live chat</b><span>Get instant help</span></div><div>🚚<b>Track order</b><span>Check your delivery</span></div><div>🛡️<b>Secure shopping</b><span>Shop with confidence</span></div></div></section>
+  </main>
+
+  <footer><div class="footer-main"><div class="brand"><div class="brand-mark">D</div><div><strong>Dutta</strong><span>ELECTRONICS</span></div></div><p>Your trusted destination for premium electronics and smart technology.</p><div class="newsletter"><input placeholder="Enter your email"><button>Subscribe</button></div></div><div class="footer-bottom"><span>© 2026 Dutta Electronics. All rights reserved.</span><span>Privacy • Terms • Contact</span></div></footer>
+
+  <div class="modal" id="cartModal"><div class="modal-box"><button class="close" id="closeCart">×</button><h2>Your cart</h2><div id="cartItems"><p>Your cart is empty.</p></div><div class="cart-total">Total: <strong id="cartTotal">₹0</strong></div><button class="primary-btn full" id="checkoutBtn">Proceed to checkout</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
